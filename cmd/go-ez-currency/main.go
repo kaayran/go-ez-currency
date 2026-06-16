@@ -1,7 +1,13 @@
+// Command go-ez-currency is a small CLI that converts an amount between two
+// currencies using live European Central Bank rates.
 package main
 
-import "fmt"
+import (
+	"os"
+
+	"github.com/kaayran/go-ez-currency/internal/cli"
+)
 
 func main() {
-	fmt.Println("Hello, go-ez-currency")
+	os.Exit(cli.Execute())
 }
