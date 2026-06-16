@@ -1,0 +1,14 @@
+# Normalize line endings: store text files with LF in the repo, regardless of
+# the OS that checked them out. This stops the "LF will be replaced by CRLF"
+# warnings on Windows and keeps diffs clean across platforms.
+* text=auto eol=lf
+
+# Explicitly mark common binary types so Git never tries to normalize them.
+*.exe binary
+*.dll binary
+*.so  binary
+*.dylib binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
